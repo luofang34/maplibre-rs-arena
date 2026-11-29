@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 MODE="${1:-local}"
 EXP_REF="${2:-main}"
-MLN_REF="${3:-4d011d99263b982d3425bc4a9e76302e8dd407c3}"
+MLN_REF="${3:-2f8ba8d8974bba8216db4bcf457ac069fe07f0c4}"
 
 mkdir -p "$ROOT/engines"
 

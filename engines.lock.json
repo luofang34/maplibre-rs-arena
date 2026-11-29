@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-29T00:51:53Z",
+  "updatedAt": "2026-11-29T02:45:54Z",
   "engines": {
     "maplibre-rs-experimental": {
       "repo": "https://github.com/luofang34/maplibre-rs-experimental.git",
       "branch": "main",
-      "rev": "cd43f336b777247c7080e6fc4dfc9d7d22fda0be"
+      "rev": "db432a61807b20e16040e3566e1538509c201fab"
     },
     "mln-rs": {
       "repo": "https://github.com/louwers/mln-rs.git",
-      "branch": "4d011d99263b982d3425bc4a9e76302e8dd407c3",
-      "rev": "4d011d99263b982d3425bc4a9e76302e8dd407c3"
+      "branch": "2f8ba8d8974bba8216db4bcf457ac069fe07f0c4",
+      "rev": "2f8ba8d8974bba8216db4bcf457ac069fe07f0c4"
     },
     "maplibre-gl-js": {
       "npm": "maplibre-gl",
