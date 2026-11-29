@@ -21,7 +21,7 @@
       "draws": 484,
       "bannerError": null,
       "nonBlank": true,
-      "lumaStdDev": 33.902,
+      "lumaStdDev": 33.899,
       "ok": true
     },
     {
@@ -86,9 +86,9 @@
       "draws": 375,
       "baselineDraws": 484,
       "drawDeltaPct": -22.521,
-      "ssim": 0.8425,
-      "activeSsim": 0.8425,
-      "diffPct": 6.347,
+      "ssim": 0.8393,
+      "activeSsim": 0.8393,
+      "diffPct": 6.436,
       "ok": true
     },
     {
@@ -99,9 +99,9 @@
       "draws": 375,
       "baselineDraws": 484,
       "drawDeltaPct": -22.521,
-      "ssim": 0.8425,
-      "activeSsim": 0.8425,
-      "diffPct": 6.347,
+      "ssim": 0.8393,
+      "activeSsim": 0.8393,
+      "diffPct": 6.436,
       "ok": true
     },
     {
@@ -112,9 +112,9 @@
       "draws": 375,
       "baselineDraws": 484,
       "drawDeltaPct": -22.521,
-      "ssim": 0.9161,
-      "activeSsim": 0.9161,
-      "diffPct": 4.064,
+      "ssim": 0.9129,
+      "activeSsim": 0.9129,
+      "diffPct": 4.154,
       "ok": true
     },
     {
@@ -124,7 +124,7 @@
       "draws": 337,
       "bannerError": null,
       "nonBlank": true,
-      "lumaStdDev": 21.017,
+      "lumaStdDev": 24.999,
       "ok": true
     },
     {
@@ -189,9 +189,9 @@
       "draws": 271,
       "baselineDraws": 337,
       "drawDeltaPct": -19.585,
-      "ssim": 0.7699,
-      "activeSsim": 0.7699,
-      "diffPct": 8.761,
+      "ssim": 0.7643,
+      "activeSsim": 0.7643,
+      "diffPct": 8.801,
       "ok": true
     },
     {
@@ -202,9 +202,9 @@
       "draws": 271,
       "baselineDraws": 337,
       "drawDeltaPct": -19.585,
-      "ssim": 0.7699,
-      "activeSsim": 0.7699,
-      "diffPct": 8.761,
+      "ssim": 0.7643,
+      "activeSsim": 0.7643,
+      "diffPct": 8.801,
       "ok": true
     },
     {
@@ -215,19 +215,19 @@
       "draws": 263,
       "baselineDraws": 337,
       "drawDeltaPct": -21.958,
-      "ssim": 0.7626,
-      "activeSsim": 0.7626,
-      "diffPct": 8.875,
+      "ssim": 0.7571,
+      "activeSsim": 0.7571,
+      "diffPct": 8.916,
       "ok": true
     },
     {
       "scenario": "S3",
       "kind": "engine-alive",
       "engine": "mln-webgpu",
-      "draws": 475,
+      "draws": 461,
       "bannerError": null,
       "nonBlank": true,
-      "lumaStdDev": 33.278,
+      "lumaStdDev": 33.282,
       "ok": true
     },
     {
@@ -290,11 +290,11 @@
       "engine": "exp-st",
       "baseline": "mln-webgpu",
       "draws": 239,
-      "baselineDraws": 475,
-      "drawDeltaPct": -49.684,
-      "ssim": 0.8525,
-      "activeSsim": 0.8525,
-      "diffPct": 6.515,
+      "baselineDraws": 461,
+      "drawDeltaPct": -48.156,
+      "ssim": 0.8521,
+      "activeSsim": 0.8521,
+      "diffPct": 6.546,
       "ok": true
     },
     {
@@ -303,11 +303,11 @@
       "engine": "exp-mt",
       "baseline": "mln-webgpu",
       "draws": 239,
-      "baselineDraws": 475,
-      "drawDeltaPct": -49.684,
-      "ssim": 0.8525,
-      "activeSsim": 0.8525,
-      "diffPct": 6.515,
+      "baselineDraws": 461,
+      "drawDeltaPct": -48.156,
+      "ssim": 0.8521,
+      "activeSsim": 0.8521,
+      "diffPct": 6.546,
       "ok": true
     },
     {
@@ -316,21 +316,21 @@
       "engine": "exp-webgl2",
       "baseline": "mln-webgpu",
       "draws": 239,
-      "baselineDraws": 475,
-      "drawDeltaPct": -49.684,
-      "ssim": 0.8563,
-      "activeSsim": 0.8563,
-      "diffPct": 6.316,
+      "baselineDraws": 461,
+      "drawDeltaPct": -48.156,
+      "ssim": 0.8559,
+      "activeSsim": 0.8559,
+      "diffPct": 6.347,
       "ok": true
     },
     {
       "scenario": "S4",
       "kind": "engine-alive",
       "engine": "mln-webgpu",
-      "draws": 84,
+      "draws": 86,
       "bannerError": null,
       "nonBlank": true,
-      "lumaStdDev": 41.79,
+      "lumaStdDev": 37.526,
       "ok": true
     },
     {
@@ -393,11 +393,11 @@
       "engine": "exp-st",
       "baseline": "mln-webgpu",
       "draws": 46,
-      "baselineDraws": 84,
-      "drawDeltaPct": -45.238,
-      "ssim": 0.9717,
-      "activeSsim": 0.9391,
-      "diffPct": 1.624,
+      "baselineDraws": 86,
+      "drawDeltaPct": -46.512,
+      "ssim": 0.9559,
+      "activeSsim": 0.9051,
+      "diffPct": 2.951,
       "ok": true
     },
     {
@@ -406,11 +406,11 @@
       "engine": "exp-mt",
       "baseline": "mln-webgpu",
       "draws": 46,
-      "baselineDraws": 84,
-      "drawDeltaPct": -45.238,
-      "ssim": 0.9717,
-      "activeSsim": 0.9391,
-      "diffPct": 1.624,
+      "baselineDraws": 86,
+      "drawDeltaPct": -46.512,
+      "ssim": 0.9559,
+      "activeSsim": 0.9051,
+      "diffPct": 2.951,
       "ok": true
     },
     {
@@ -419,11 +419,11 @@
       "engine": "exp-webgl2",
       "baseline": "mln-webgpu",
       "draws": 46,
-      "baselineDraws": 84,
-      "drawDeltaPct": -45.238,
-      "ssim": 0.9706,
-      "activeSsim": 0.9368,
-      "diffPct": 1.678,
+      "baselineDraws": 86,
+      "drawDeltaPct": -46.512,
+      "ssim": 0.9548,
+      "activeSsim": 0.9028,
+      "diffPct": 3.005,
       "ok": true
     },
     {
@@ -443,7 +443,7 @@
       "draws": 63,
       "bannerError": null,
       "nonBlank": true,
-      "lumaStdDev": 38.874,
+      "lumaStdDev": 38.857,
       "ok": true
     },
     {
@@ -474,8 +474,8 @@
       "draws": 63,
       "baselineDraws": 63,
       "drawDeltaPct": 0,
-      "ssim": 0.9996,
-      "diffPct": 0.003,
+      "ssim": 1,
+      "diffPct": 0,
       "ok": true
     },
     {
@@ -486,8 +486,8 @@
       "draws": 62,
       "baselineDraws": 63,
       "drawDeltaPct": -1.587,
-      "ssim": 0.9428,
-      "diffPct": 3.559,
+      "ssim": 0.9432,
+      "diffPct": 3.554,
       "ok": true
     },
     {
@@ -690,26 +690,16 @@
       "scenario": "S8",
       "kind": "engine-alive",
       "engine": "mln-webgpu",
-      "draws": 465,
+      "draws": 463,
       "bannerError": null,
       "nonBlank": true,
-      "lumaStdDev": 33.164,
+      "lumaStdDev": 33.649,
       "ok": true
     },
     {
       "scenario": "S8",
       "kind": "engine-alive",
       "engine": "exp-st",
-      "draws": 422,
-      "bannerError": null,
-      "nonBlank": true,
-      "lumaStdDev": 38.527,
-      "ok": true
-    },
-    {
-      "scenario": "S8",
-      "kind": "engine-alive",
-      "engine": "exp-mt",
       "draws": 422,
       "bannerError": null,
       "nonBlank": true,
@@ -719,11 +709,21 @@
     {
       "scenario": "S8",
       "kind": "engine-alive",
+      "engine": "exp-mt",
+      "draws": 422,
+      "bannerError": null,
+      "nonBlank": true,
+      "lumaStdDev": 38.667,
+      "ok": true
+    },
+    {
+      "scenario": "S8",
+      "kind": "engine-alive",
       "engine": "exp-webgl2",
       "draws": 422,
       "bannerError": null,
       "nonBlank": true,
-      "lumaStdDev": 39.686,
+      "lumaStdDev": 39.507,
       "ok": true
     },
     {
@@ -734,8 +734,8 @@
       "draws": 422,
       "baselineDraws": 422,
       "drawDeltaPct": 0,
-      "ssim": 0.9923,
-      "diffPct": 0.435,
+      "ssim": 0.9894,
+      "diffPct": 0.566,
       "ok": true
     },
     {
@@ -746,8 +746,8 @@
       "draws": 422,
       "baselineDraws": 422,
       "drawDeltaPct": 0,
-      "ssim": 0.9464,
-      "diffPct": 2.576,
+      "ssim": 0.9477,
+      "diffPct": 2.447,
       "ok": true
     },
     {
@@ -756,11 +756,11 @@
       "engine": "exp-st",
       "baseline": "mln-webgpu",
       "draws": 422,
-      "baselineDraws": 465,
-      "drawDeltaPct": -9.247,
-      "ssim": 0.8384,
-      "activeSsim": 0.8384,
-      "diffPct": 7.771,
+      "baselineDraws": 463,
+      "drawDeltaPct": -8.855,
+      "ssim": 0.8333,
+      "activeSsim": 0.8333,
+      "diffPct": 7.86,
       "ok": true
     },
     {
@@ -769,11 +769,11 @@
       "engine": "exp-mt",
       "baseline": "mln-webgpu",
       "draws": 422,
-      "baselineDraws": 465,
-      "drawDeltaPct": -9.247,
-      "ssim": 0.8364,
-      "activeSsim": 0.8364,
-      "diffPct": 7.881,
+      "baselineDraws": 463,
+      "drawDeltaPct": -8.855,
+      "ssim": 0.8348,
+      "activeSsim": 0.8348,
+      "diffPct": 7.797,
       "ok": true
     },
     {
@@ -782,11 +782,11 @@
       "engine": "exp-webgl2",
       "baseline": "mln-webgpu",
       "draws": 422,
-      "baselineDraws": 465,
-      "drawDeltaPct": -9.247,
-      "ssim": 0.867,
-      "activeSsim": 0.867,
-      "diffPct": 6.474,
+      "baselineDraws": 463,
+      "drawDeltaPct": -8.855,
+      "ssim": 0.8707,
+      "activeSsim": 0.8707,
+      "diffPct": 6.1,
       "ok": true
     }
   ],
@@ -829,7 +829,7 @@
     },
     "S3": {
       "mln-webgpu": {
-        "settledDrawCalls": 475,
+        "settledDrawCalls": 461,
         "parityPngPath": "/Users/fangluo/maplibre-rs-arena/reports/parity-last/S3-mln-webgpu.png"
       },
       "exp-st": {
@@ -847,7 +847,7 @@
     },
     "S4": {
       "mln-webgpu": {
-        "settledDrawCalls": 84,
+        "settledDrawCalls": 86,
         "parityPngPath": "/Users/fangluo/maplibre-rs-arena/reports/parity-last/S4-mln-webgpu.png"
       },
       "exp-st": {
@@ -915,7 +915,7 @@
     },
     "S8": {
       "mln-webgpu": {
-        "settledDrawCalls": 465,
+        "settledDrawCalls": 463,
         "parityPngPath": "/Users/fangluo/maplibre-rs-arena/reports/parity-last/S8-mln-webgpu.png"
       },
       "exp-st": {
