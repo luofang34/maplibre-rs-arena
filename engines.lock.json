@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T02:45:54Z",
+  "updatedAt": "2026-11-29T04:26:07Z",
   "engines": {
     "maplibre-rs-experimental": {
       "repo": "https://github.com/luofang34/maplibre-rs-experimental.git",
       "branch": "main",
-      "rev": "db432a61807b20e16040e3566e1538509c201fab"
+      "rev": "c05fc4e5f6cf4fd2b13c78dadc713e69d9734b86"
     },
     "mln-rs": {
       "repo": "https://github.com/louwers/mln-rs.git",
