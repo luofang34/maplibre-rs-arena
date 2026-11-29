@@ -79,7 +79,13 @@
       "type": "line",
       "source": "openmaptiles",
       "source-layer": "boundary",
-      "filter": ["<=", ["get", "admin_level"], 2],
+      "filter": [
+        "all",
+        ["<=", ["get", "admin_level"], 2],
+        ["!=", ["get", "maritime"], 1],
+        ["!=", ["get", "disputed"], 1],
+        ["!", ["has", "claimed_by"]]
+      ],
       "paint": {
         "line-color": "#5eead4",
         "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.7, 6, 1.8],
@@ -117,6 +123,12 @@
       "type": "symbol",
       "source": "openmaptiles",
       "source-layer": "place",
+      "filter": [
+        "all",
+        ["!=", ["get", "name:en"], "Republic of Crimea"],
+        ["!=", ["get", "name_en"], "Republic of Crimea"],
+        ["!=", ["get", "name"], "Республика Крым"]
+      ],
       "layout": {
         "text-field": ["coalesce", ["get", "name:en"], ["get", "name"]],
         "text-font": ["Noto Sans Regular"],

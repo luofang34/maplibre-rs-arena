@@ -7,6 +7,7 @@ import type {
   RunnerStartConfig,
   RunnerStatus,
 } from '../shared/types';
+import { applyDefaultStylePolicy } from './default-style-policy';
 import { buildSensorGrid } from './dynamic-geojson';
 
 declare const __ARENA_BUILD_REV__: string | undefined;
@@ -462,6 +463,7 @@ export async function createExpRunner(
       throw new Error(`HTTP ${styleResp.status} fetching ${resolvedStyleUrl}`);
     }
     const styleObj = (await styleResp.json()) as Record<string, unknown>;
+    applyDefaultStylePolicy(styleObj);
     styleObj.center = [cfg.camera.lng + eyeOffset, cfg.camera.lat];
     styleObj.zoom = cfg.camera.zoom;
     styleObj.bearing = cfg.camera.bearing;

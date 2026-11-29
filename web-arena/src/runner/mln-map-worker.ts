@@ -1,3 +1,4 @@
+import { applyDefaultStylePolicy } from './default-style-policy';
 import type { FromMlnWorker, MlnCameraTuple, MlnInput, MlnStartMessage, ToMlnWorker } from './mln-protocol';
 import { ensureMlnWebGpuCompat } from './mln-webgpu-compat';
 
@@ -146,10 +147,24 @@ function percentEncodeFontStack(text: string): string {
 }
 
 function preloadStyle(url: string, ratio: number, zoom: number): void {
-  preloadUrl(url)
-    ?.then((res): Promise<unknown> | undefined => (res.ok ? res.clone().json() : undefined))
-    .then((style) => {
-      if (!isRecord(style)) return;
+  if (typeof url !== 'string' || !/^https?:\/\//.test(url) || preloads.has(url)) {
+    return;
+  }
+  const patchedResponse: Promise<Response> = fetch(url).then(async (res) => {
+    if (!res.ok) {
+      settlePreload.get(res)?.();
+      return res;
+    }
+    try {
+      const style = (await res.json()) as unknown;
+      settlePreload.get(res)?.();
+      if (!isRecord(style)) {
+        return new Response(JSON.stringify(style), {
+          status: res.status,
+          headers: { 'content-type': 'application/json' },
+        });
+      }
+      applyDefaultStylePolicy(style);
       for (const source of Object.values(isRecord(style.sources) ? style.sources : {})) {
         if (isRecord(source)) preloadUrl(source.url);
       }
@@ -174,8 +189,18 @@ function preloadStyle(url: string, ratio: number, zoom: number): void {
           );
         }
       }
-    })
-    .catch(() => {});
+      return new Response(JSON.stringify(style), {
+        status: 200,
+        headers: { 'content-type': 'application/json' },
+      });
+    } catch (err) {
+      settlePreload.get(res)?.();
+      throw err;
+    }
+  });
+  patchedResponse.catch(() => {});
+  const expiry = setTimeout(() => preloads.delete(url), 60_000);
+  preloads.set(url, { response: patchedResponse, expiry });
 }
 
 const post = (msg: FromMlnWorker, transfer: Transferable[] = []) => self.postMessage(msg, transfer);

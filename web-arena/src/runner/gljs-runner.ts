@@ -8,6 +8,7 @@ import type {
   RunnerStartConfig,
   RunnerStatus,
 } from '../shared/types';
+import { applyDefaultStylePolicy } from './default-style-policy';
 import { buildSensorGrid } from './dynamic-geojson';
 
 export async function createGlJsRunner(
@@ -57,10 +58,26 @@ export async function createGlJsRunner(
   emitStatus({ state: 'loading', message: 'Loading MapLibre GL JS reference baseline…' });
   const startAt = performance.now();
   const resolvedStyleUrl = new URL(cfg.styleUrl, location.origin).href;
+  let styleSpec: maplibregl.StyleSpecification;
+  try {
+    const styleResp = await origFetch(resolvedStyleUrl);
+    if (!styleResp.ok) {
+      throw new Error(`HTTP ${styleResp.status} fetching ${resolvedStyleUrl}`);
+    }
+    const styleObj = (await styleResp.json()) as Record<string, unknown>;
+    applyDefaultStylePolicy(styleObj);
+    styleSpec = styleObj as unknown as maplibregl.StyleSpecification;
+  } catch (err) {
+    emitStatus({
+      state: 'error',
+      message: `Failed to load style ${resolvedStyleUrl}: ${String(err)}`,
+    });
+    throw err;
+  }
 
   const map = new maplibregl.Map({
     container: glContainer,
-    style: resolvedStyleUrl,
+    style: styleSpec,
     center: [cfg.camera.lng + eyeOffset, cfg.camera.lat],
     zoom: cfg.camera.zoom,
     bearing: cfg.camera.bearing,

@@ -127,6 +127,12 @@
       "type": "symbol",
       "source": "openmaptiles",
       "source-layer": "place",
+      "filter": [
+        "all",
+        ["!=", ["get", "name:en"], "Republic of Crimea"],
+        ["!=", ["get", "name_en"], "Republic of Crimea"],
+        ["!=", ["get", "name"], "Республика Крым"]
+      ],
       "layout": {
         "text-field": ["coalesce", ["get", "name:en"], ["get", "name"]],
         "text-font": ["Noto Sans Regular"],
